@@ -1,3 +1,5 @@
+![MK-QuizFlow — project banner](assets/banner.svg)
+
 # MK QuizFlow
 
 Turn PDFs, notes and pasted text into quizzes, flashcards and practice tests — right in your browser.
@@ -234,3 +236,8 @@ If QuizFlow graduates to its own domain (candidate: `mkquizflow.com`):
 ---
 
 Built and maintained by Kazi Musharraf. Open source for everyone.
+
+
+## Preview
+
+![MK-QuizFlow live screenshot](assets/screenshots/MK-QuizFlow.png)
